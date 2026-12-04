@@ -14,6 +14,16 @@ lottery6 is a number lottery game for web browsers, on PC or your phone. You pic
 
 <p align="center"><b>▶ <a href="https://nao1215.github.io/lottery6/">Play in your browser</a></b> — no download, on PC or your phone · or get a zip for your desktop from <a href="https://github.com/nao1215/lottery6/releases">the releases</a></p>
 
+On Windows, [Scoop](https://scoop.sh/) installs the `lottery6` command and a Start menu shortcut:
+
+```shell
+scoop bucket add nao1215 https://github.com/nao1215/scoop-bucket
+```
+
+```shell
+scoop install lottery6
+```
+
 <p align="center"><img src="./doc/img/demo.gif" width="720" alt="auto buy running: the draws come one after another on the phone"></p>
 
 | Pick six numbers | The draw | Out of money: ask Aoi |
